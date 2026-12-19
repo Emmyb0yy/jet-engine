@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a jet engine works · CFM56-7B in code</title>
+<meta name="claude:search" content="An interactive 3D engineering drawing of a CFM56-7B turbofan jet engine on light drafting paper. It opens on a Boeing 737 wing, slows the fan down, cuts the engine open and walks through suck, squeeze, bang and blow. Readers can change the throttle, slow motion, cutaway and take the engine apart. A how-it-works explainer in a technical blueprint style.">
+<meta name="description" content="An interactive 3D drawing of a CFM56-7B turbofan, the engine on every Boeing 737 NG. Slow it down, cut it open, take it apart. Built in code, with no 3D models, images or audio files.">
+<link rel="stylesheet" href="css/sheet.css">
+</head>
+<body>
+<main>
+  <h1 class="sr">How a jet engine works</h1>
+  <p class="sr">An interactive drawing of a CFM56-7B turbofan. Air is sucked in by the fan, squeezed by twelve compressor rows, burnt with fuel in the combustor, and blown out through the turbines that drive the fan and compressor. Use the buttons along the bottom, the space bar to pause, and the arrow keys to move between chapters.</p>
+  <canvas id="paper" aria-hidden="true"></canvas>
+  <canvas id="gl" aria-label="3D cutaway drawing of a CFM56-7B jet engine"></canvas>
+  <canvas id="ui" tabindex="0" aria-label="Engine drawing and controls"></canvas>
+  <div id="note" class="note">Drawing the engine…</div>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
