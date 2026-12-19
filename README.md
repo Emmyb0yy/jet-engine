@@ -4,7 +4,7 @@ A CFM56-7B turbofan, the engine on every Boeing 737 NG, drawn and run entirely f
 
 No 3D models, no textures, no image files, no sound files. The shapes, the motion, the drawing and the sound come from the code in this folder, with three.js vendored for WebGL.
 
-**Live:** LIVE_URL
+**Live:** https://emmyb0yy.github.io/jet-engine/
 
 Demo videos: [landscape](media/jet-x-landscape-1920x1080.mp4) and [portrait](media/jet-ig-portrait-1080x1920.mp4).
 
